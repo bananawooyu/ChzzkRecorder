@@ -9,8 +9,8 @@
 
 ## 다운로드 및 실행
 
-1. 우측 **[Releases](../../releases)** 페이지에서 최신 버전의 **`치지직 녹화기.exe`**를 다운로드합니다.
-2. 별도 설치 과정 없이 `치지직 녹화기.exe`를 바로 실행합니다.
+1. 우측 **[Releases](../../releases)** 페이지에서 최신 버전의 **`ChzzkRecorder.exe`**를 다운로드합니다.
+2. 별도 설치 과정 없이 `ChzzkRecorder.exe`를 바로 실행합니다.
 3. 필수 외부 도구(**Streamlink**, **FFmpeg**)가 PC에 없다면 프로그램 상단 안내 배너 또는 `[환경 설정] → [계정 · 도구]`에서 **원클릭 자동 설치**할 수 있습니다.
 
 > 실행 시 `.NET 8 Desktop Runtime`이 필요하다는 안내가 표시되면 Microsoft 공식 페이지에서 [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)을 설치해 주세요.
